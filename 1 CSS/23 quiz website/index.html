@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="styles.css" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="UTF-8" />
+        <meta
+            name="description"
+            content="freeCodeCamp Accessibility Quiz practice project"
+        />
+        <title>Accessibility Quiz practice project</title>
+    </head>
+    <body>
+        <header>
+            <img
+                src="https://cdn.freecodecamp.org/platform/universal/fcc_primary.svg"
+                alt="freeCodeCamp"
+                id="logo"
+            />
+            <h1>HTML/CSS Quiz</h1>
+            <nav>
+                <ul>
+                    <li>
+                        <a herf="#student-info">INFO</a>
+                    </li>
+                    <li>
+                        <a href="#html-questions">HTML</a>
+                    </li>
+                    <li>
+                        <a herf="#css-questions">CSS</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <form
+                method="post"
+                action="https://freecodecamp.org/practice-project/accessibility-quiz"
+            >
+                <section role="region" aria-labelledby="student-info">
+                    <h2 id="student-info">Student Info</h2>
+                    <div class="info">
+                        <label for="name">Sudent Name</label>
+                        <input id="name" name="name" />
+                    </div>
+                    <div class="info">
+                        <label for="email">Email</label>
+                        <input id="email" type="email" name="email" />
+                    </div>
+                    <div class="info">
+                        <label for="birthDate">Birth Date</label>
+                        <input id="birthDate" type="date" name="birthDate" />
+                    </div>
+                </section>
+                <section role="region" aria-labelledby="html-questions">
+                    <h2 id="html-questions">HTML</h2>
+                    <div class="question-block">
+                        <h3><span class="sr-only">1</span></h3>
+                        <fieldset class="question"></fieldset>
+                    </div>
+                    <div class="question-block">
+                        <h3><span class="sr-only">2</span></h3>
+                        <fieldset class="question"></fieldset>
+                    </div>
+                </section>
+                <section role="region" aria-labelledby="css-questions">
+                    <h2 id="css-questions">CSS</h2>
+                    <input type="submit" />
+                </section>
+            </form>
+        </main>
+    </body>
+</html>
